@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<head>
+    
+    <title>Bella's Pizza House</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+     <link rel="icon" type="image/x-icon" href="mid1.webp">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg " style="background-color: rgb(143, 180, 69);">
+        <div class="container">
+            <a class="navbar-brand" href="#">Bella’s Pizza House</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="locations.html">Locations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html"><i class="bi bi-person-circle"></i></a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html"><i class="bi bi-basket2-fill"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+ <br>
+ <br>
+ <br>
+ <br>
+<h4><i>Where wood-fired crust meets a warm-hearted chef...</i></h4>
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts for a modern look -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: rgb(248, 214, 131);
+      color: #333;
+    }
+
+    .section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+      gap: 40px;
+    }
+
+    .section.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .text {
+      flex: 1 1 400px;
+    }
+
+    .text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color:  rgb(163, 38, 10);
+    }
+
+    .text p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    .image {
+      flex: 0 0 300px;
+      max-width: 300px;
+    }
+
+    .image img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .hours {
+      text-align: center;
+      padding: 40px 20px;
+      background: #fdf2e9;
+    }
+
+    .hours h1 {
+      color: #c0392b;
+      font-size: 2rem;
+    }
+
+    .hours p {
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .section.reverse {
+        flex-direction: column;
+      }
+
+      .text h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Chef Bella Section -->
+  <div class="section">
+    <div class="text">
+      <h1>👩‍🍳 Meet Chef Bella</h1>
+      <p>
+        Chef Bella is the heart behind the house. Inspired by her Nonna’s kitchen and trained in both traditional Italian cuisine and modern culinary techniques, Bella brings soul to every dish she creates. Her philosophy is simple: "Cook with love, serve with joy."
+        <br><br>
+        She believes in fresh ingredients, bold flavors, and building a space where food brings people together. When she’s not perfecting dough or experimenting with new recipes, you’ll find her chatting with customers or mentoring young chefs in the community.
+      </p>
+    </div>
+    <div class="image">
+      <img src="/img/chef.webp" alt="Chef Bella">
+    </div>
+  </div>
+
+  <!-- About Pizza House Section (reversed) -->
+  <div class="section reverse">
+    <div class="text">
+      <h1>🍕 About Bella’s Pizza House</h1>
+      <p>
+        Welcome to Bella’s Pizza House — where every slice tells a story. Founded with a passion for authentic Italian flavors and a love for community, Bella’s Pizza House brings traditional pizza-making into a warm, modern setting. From hand-stretched dough to slow-simmered sauces, we believe great pizza starts with simple, high-quality ingredients and ends with a smile.
+        <br><br>
+        Whether you're here for a classic Margherita or one of our signature creations, we promise every bite is made with care.
+      </p>
+    </div>
+    <div class="image">
+      <img src="/img/restaurant.jpg" alt="Bella's Pizza House">
+    </div>
+  </div>
+
+  <!-- Opening Hours -->
+  <div class="hours">
+    <h1><b>Opening Hours</b></h1>
+    <p>Morning: 8:00 AM – 1:00 PM</p>
+    <p>Evening: 3:00 PM – 8:00 PM</p>
+    <p>Sunday: Closed</p>
+  </div>
+
+</body>
+</html>
+
